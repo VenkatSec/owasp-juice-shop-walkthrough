@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Local configuration
+config.local.*
+docker-compose.override.yml
+compose.override.yaml
+
+# Docker and temporary files
+*.log
+*.tmp
+*.bak
+tmp/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local lab data
+local-data/
+database/
+*.sqlite
+*.db
+
+# Sensitive assessment evidence
+evidence/private/
+screenshots/private/
+reports/private/
